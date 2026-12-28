@@ -94,6 +94,18 @@
   --scrim: rgba(0, 0, 0, 0.5);
 }
 
+:root[data-theme='drift'] {
+  /* Drift: stone gray with a bone highlight. In a space the whole room leans toward that space's color (data-tint, below). */
+  color-scheme: dark;
+  --ground: #1B1E21; --panel: #23272B; --surface: #30353A; --surface-2: #4A5158; --crust: #15181A; --line: #3A4046;
+  --overlay: #828B93; --subtle: #8F979E; --ink: #E9ECEE; --muted: #A9B1B8;
+  --accent: #E6DCC3; --accent-ink: #1B1E21; --accent-soft: #3B3A35;
+  --ok: #93CBA0; --err: #F0928B; --warn: #F0A97B; --info: #8FB6F2;
+  --red: #F0928B; --maroon: #E3A09A; --peach: #F0A97B; --yellow: #E8C572; --green: #93CBA0; --teal: #7FCBC2; --sky: #8CCDE6;
+  --sapphire: #7DBBE3; --blue: #8FB6F2; --lavender: #B3BAF3; --mauve: #C5A8EC; --pink: #EDA6C9; --flamingo: #EDBDB8; --rosewater: #F1DAD2;
+  --brand-1: #F1DAD2; --brand-2: #8FB6F2; --brand-3: #7FCBC2;
+}
+
 :root[data-theme='black'] {
   /* True black: best on OLED screens. */
   color-scheme: dark;
@@ -463,4 +475,14 @@
     --h-row: 44px; --h-seg: 38px; --h-search: 44px; --h-nav: 44px; --h-field: 56px;
     --sw-w: 48px; --sw-h: 28px; --tick: 22px; --fs-field: 16px;
   }
+}
+
+/* ---- The room takes on the space's color (Drift theme only) ----------------------------------------------------
+   An app sets data-tint="on" and --tint to the space's color on <html>. Everything stays a dark gray, leaning that way. */
+:root { --bone: #E6DCC3; } /* "Everything": no one space */
+:root[data-tint='on'] {
+  --ground: color-mix(in oklab, var(--tint) 11%, #1A1C1E); --panel: color-mix(in oklab, var(--tint) 9%, #222528);
+  --surface: color-mix(in oklab, var(--tint) 13%, #2D3135); --surface-2: color-mix(in oklab, var(--tint) 16%, #454B51);
+  --crust: color-mix(in oklab, var(--tint) 8%, #131517); --line: color-mix(in oklab, var(--tint) 14%, #363B40);
+  --accent: var(--tint); --accent-soft: color-mix(in oklab, var(--tint) 24%, #25292C);
 }

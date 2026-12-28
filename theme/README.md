@@ -3,9 +3,9 @@
 > **This repo is the master copy.** Each app carries its own copy in a `theme/` folder. Change it here first, then copy it into the apps.
 > MIT licensed: use it in your own app if you like it. The fonts are IBM Plex ([OFL](fonts/OFL.txt)), and Mocha and Latte are [Catppuccin](https://github.com/catppuccin/catppuccin) (MIT).
 
-**Version 2026-11-20** (see Changes at the bottom; each app's copy should show the same version).
+**Version 2026-12-16** (see Changes at the bottom; each app's copy should show the same version).
 
-One look for all of our apps: glass windows, round corners, thin lines, and 19 themes to pick from
+One look for all of our apps: glass windows, round corners, thin lines, and 20 themes to pick from
 (Catppuccin Mocha is the home one). Every app gets a copy of this folder.
 
 **See it:** open `preview.html` in a browser. It shows every color, button, control, the settings window and the
@@ -69,7 +69,7 @@ theme, and the slider tests glass. `preview.html#spruce` opens straight in a the
 
 ## Themes
 
-19 themes, all built the same way, so an app that uses the role names follows any of them with no extra work.
+20 themes, all built the same way, so an app that uses the role names follows any of them with no extra work.
 
 | | Dark | Light |
 | --- | --- | --- |
@@ -222,6 +222,7 @@ Any app's chat may change the theme, as long as it changes the master first, so 
 
 ## Changes
 
+- **2026-12-16**: new theme Drift (stone gray) with `data-tint` + `--tint`: the whole room leans toward one color. Font Atkinson Hyperlegible Next added for Drift's new look.
 - **2026-11-20** **Status words read on light themes.** New colors `--ok-tx`, `--warn-tx`, `--err-tx`, `--info-tx`: a status
   color for when it is a word. On dark themes they are the status color itself (nothing changes). On light themes they are the
   same color darkened toward the text color until a small word passes 4.5 to 1, on the panel and on its own soft fill; Latte
