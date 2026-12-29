@@ -16,7 +16,7 @@ once it passes. Ask before deleting, moving or overwriting anything outside the 
 4. **Free plans only.** Vercel Hobby: at most 12 function files in `api/` (files and folders starting with `_` don't
    count), one scheduled job a day. Neon Free: 1 GB. Don't add a paid service.
 5. **One look across all the apps.** `theme/` is a copy of the shared theme (master: the
-   `theme` repo). Never write a color, corner or shadow by hand; use the variables. `src/styles/app.css` is only Cairn's own
+   `theme/` folder in the `app-team` repo). Never write a color, corner or shadow by hand; use the variables. `src/styles/app.css` is only Cairn's own
    parts. Clean look is on (`data-clean="on"`), glass is off. Settings follows `theme/SETTINGS.md`.
 6. **Plain words in every label and message.** Errors say what happened and what to do, never a code.
 7. **No secrets or personal details in the repo.** `CAIRN_SECRET` and `DATABASE_URL` live in Vercel. The repo is public: write "the owner", never a name.
