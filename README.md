@@ -1,11 +1,13 @@
 # Cairn
 
-A bookmark manager and read-it-later app that runs on your own free Vercel and Neon accounts. Save a link, find it again fast, read it clean.
+Cairn saves bookmarks and searchable copies of articles in a personal reading library.
 
-- Paste a link and Cairn keeps the page's text, so you can search inside it and still have it if the page disappears.
-- Collections, tags, favorites, three views, and an order you can drag.
-- Brings your Raindrop bookmarks in, and exports everything again as CSV or bookmarks HTML.
-- One user, behind your own password. Nobody else can sign up on your copy.
+- Save a link and keep a readable copy of the page.
+- Find an article by a phrase inside it.
+- Group links with collections and tags.
+- Mark favorites and set aside articles to read later.
+
+![Cairn with sample data](docs/showcase/1.jpg)
 
 ## Put your own copy online
 
